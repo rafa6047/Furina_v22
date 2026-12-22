@@ -1,0 +1,318 @@
+{
+  "bird_html": {
+    "file": "bird.html",
+    "type": "html",
+    "label": "Flappy Bird"
+  },
+  "chess_html": {
+    "file": "chess.html",
+    "type": "html",
+    "label": "Mini Chess"
+  },
+  "dino_html": {
+    "file": "dino.html",
+    "type": "html",
+    "label": "Dino Runner"
+  },
+  "mbim_html": {
+    "file": "mbim.html",
+    "type": "html",
+    "label": "Highway Rush"
+  },
+  "plane_html": {
+    "file": "plane.html",
+    "type": "html",
+    "label": "Space Rush"
+  },
+  "ttc_html": {
+    "file": "ttc.html",
+    "type": "html",
+    "label": "Tic-Tac-Toe Premium"
+  },
+  "angrybirds": {
+    "file": "angrybirds.html",
+    "type": "html",
+    "label": "Angry Birds Mini",
+    "primitiveType": "GenAIaeacdsnwHtmlPrimitive",
+    "trustedSources": []
+  },
+  "balap": {
+    "file": "balap.html",
+    "type": "html",
+    "label": "🏎️ Turbo Race 2.5D • Fitur By: × - Mornye </>",
+    "primitiveType": "GenAIaeacdsnwHtmlPrimitive",
+    "trustedSources": []
+  },
+  "battleship": {
+    "file": "battleship.html",
+    "type": "html",
+    "label": "Battleship",
+    "primitiveType": "GenAIaeacdsnwHtmlPrimitive",
+    "trustedSources": [
+      "https://radiant-cucurucho-428266.netlify.app"
+    ]
+  },
+  "blockblast": {
+    "file": "blockblast.html",
+    "type": "html",
+    "label": "Block Blast Mini Game",
+    "primitiveType": "GenAIaeacdsnwHtmlPrimitive",
+    "trustedSources": [
+      "hirara.dev"
+    ]
+  },
+  "colorblock": {
+    "file": "colorblock.html",
+    "type": "html",
+    "label": "Color Block Puzzle",
+    "primitiveType": "GenAIaeacdsnwHtmlPrimitive",
+    "trustedSources": []
+  },
+  "dino_fa": {
+    "file": "dino_fa.html",
+    "type": "html",
+    "label": "× - Mornye </> Dino Run 🦖✨",
+    "primitiveType": "GenAIaeacdsnwHtmlPrimitive",
+    "trustedSources": []
+  },
+  "fruitslot": {
+    "file": "fruitslot.html",
+    "type": "html",
+    "label": "FRUIT SLOT 🎰",
+    "primitiveType": "GenAIaeacdsnwHtmlPrimitive",
+    "trustedSources": []
+  },
+  "geometrydash": {
+    "file": "geometrydash.html",
+    "type": "html",
+    "label": "Geometry Dash Mini Game",
+    "primitiveType": "GenAIaeacdsnwHtmlPrimitive",
+    "trustedSources": [
+      "hirara.dev"
+    ]
+  },
+  "mahjong": {
+    "file": "mahjong.html",
+    "type": "html",
+    "label": "🀄 KYOKO MAHJONG • Fitur By: × - Mornye </>",
+    "primitiveType": "GenAIaeacdsnwHtmlPrimitive",
+    "trustedSources": []
+  },
+  "memorymatch": {
+    "file": "memorymatch.html",
+    "type": "html",
+    "label": "Memory Match",
+    "primitiveType": "GenAIaeacdsnwHtmlPrimitive",
+    "trustedSources": []
+  },
+  "minesweeper": {
+    "file": "minesweeper.html",
+    "type": "html",
+    "label": "Minesweeper — Bomb & Numbers 💣",
+    "primitiveType": "GenAIaeacdsnwHtmlPrimitive",
+    "trustedSources": []
+  },
+  "mortalkombat": {
+    "file": "mortalkombat.html",
+    "type": "html",
+    "label": "Mortal Kombat",
+    "primitiveType": "GenAIaeacdsnwHtmlPrimitive",
+    "trustedSources": []
+  },
+  "pacman": {
+    "file": "pacman.html",
+    "type": "html",
+    "label": "Pac-Man Classic",
+    "primitiveType": "GenAIaeacdsnwHtmlPrimitive",
+    "trustedSources": []
+  },
+  "slot2": {
+    "file": "slot2.html",
+    "type": "html",
+    "label": "🎰 FRUIT BONANZA",
+    "primitiveType": "GenAIaeacdsnwHtmlPrimitive",
+    "trustedSources": []
+  },
+  "slotui": {
+    "file": "slotui.html",
+    "type": "html",
+    "label": "Fruit Bonanza",
+    "primitiveType": "FOAHtmlPrimitiveDemoDONOTUSE",
+    "trustedSources": []
+  },
+  "sonik": {
+    "file": "sonik.html",
+    "type": "html",
+    "label": "🌀 SPEEDY DASH v4",
+    "primitiveType": "GenAIaeacdsnwHtmlPrimitive",
+    "trustedSources": []
+  },
+  "speedydash": {
+    "file": "speedydash.html",
+    "type": "html",
+    "label": "Speedy Dash - Emerald Coast Run",
+    "primitiveType": "GenAIaeacdsnwHtmlPrimitive",
+    "trustedSources": []
+  },
+  "stickman": {
+    "file": "stickman.html",
+    "type": "html",
+    "label": "Stickman 3D • Fitur By: × - Mornye </>",
+    "primitiveType": "GenAIaeacdsnwHtmlPrimitive",
+    "trustedSources": []
+  },
+  "supermario": {
+    "file": "supermario.html",
+    "type": "html",
+    "label": "Super Mario Mini",
+    "primitiveType": "GenAIaeacdsnwHtmlPrimitive",
+    "trustedSources": []
+  },
+  "tetris_fa": {
+    "file": "tetris_fa.html",
+    "type": "html",
+    "label": "🧱 TETRIS",
+    "primitiveType": "GenAIaeacdsnwHtmlPrimitive",
+    "trustedSources": []
+  },
+  "tts": {
+    "file": "tts.html",
+    "type": "html",
+    "label": "× - Mornye </> TTS • Crossword 🧩",
+    "primitiveType": "GenAIaeacdsnwHtmlPrimitive",
+    "trustedSources": []
+  },
+  "ttt_fa": {
+    "file": "ttt_fa.html",
+    "type": "html",
+    "label": "× - Mornye </> Tic Tac Toe ✕○",
+    "primitiveType": "GenAIaeacdsnwHtmlPrimitive",
+    "trustedSources": []
+  },
+  "chess_fa": {
+    "file": "chess_fa.html",
+    "type": "html",
+    "label": "× - Mornye </> Chess ♟️✨ - by × - Mornye </>",
+    "primitiveType": "GenAIaeacdsnwHtmlPrimitive",
+    "trustedSources": []
+  },
+  "mornyegames": {
+    "file": "mornyegames.json",
+    "type": "multitab",
+    "label": "× - Mornye </> Games • Fitur By: × - Mornye </>"
+  },
+  "allgame": {
+    "file": "allgame.json",
+    "type": "multitab",
+    "label": "> aw aw aa"
+  },
+  "battleshipmp": {
+    "file": "battleshipmp.html",
+    "type": "html",
+    "label": "BattleshipMP",
+    "primitiveType": "GenAIaeacdsnwHtmlPrimitive",
+    "trustedSources": [
+      "https://radiant-cucurucho-428266.netlify.app"
+    ]
+  },
+  "quoridormp": {
+    "file": "quoridormp.html",
+    "type": "html",
+    "label": "QuoridorMP",
+    "primitiveType": "GenAIaeacdsnwHtmlPrimitive",
+    "trustedSources": [
+      "https://radiant-cucurucho-428266.netlify.app"
+    ]
+  },
+  "wordlelive": {
+    "file": "wordlelive.html",
+    "type": "html",
+    "label": "Wordle Live",
+    "primitiveType": "GenAIaeacdsnwHtmlPrimitive",
+    "trustedSources": []
+  },
+  "typinglive": {
+    "file": "typinglive.html",
+    "type": "html",
+    "label": "Typing Speed Live",
+    "primitiveType": "GenAIaeacdsnwHtmlPrimitive",
+    "trustedSources": []
+  },
+  "paintlive": {
+    "file": "paintlive.html",
+    "type": "html",
+    "label": "Pixel Paint Live",
+    "primitiveType": "GenAIaeacdsnwHtmlPrimitive",
+    "trustedSources": []
+  },
+  "isekailive": {
+    "file": "isekailive.html",
+    "type": "html",
+    "label": "Isekai RPG Live",
+    "primitiveType": "GenAIaeacdsnwHtmlPrimitive",
+    "trustedSources": []
+  },
+  "destroylive": {
+    "file": "destroylive.html",
+    "type": "html",
+    "label": "Destroy Blocks Live",
+    "primitiveType": "GenAIaeacdsnwHtmlPrimitive",
+    "trustedSources": []
+  },
+  "rodalive": {
+    "file": "rodalive.html",
+    "type": "html",
+    "label": "Roda Keberuntungan Live",
+    "primitiveType": "GenAIaeacdsnwHtmlPrimitive",
+    "trustedSources": []
+  },
+  "gamelive": {
+    "file": "gamelive.html",
+    "type": "html",
+    "label": "Game Arcade 4-in-1",
+    "primitiveType": "GenAIaeacdsnwHtmlPrimitive",
+    "trustedSources": []
+  },
+  "games5in1": {
+    "file": "games5in1.html",
+    "type": "html",
+    "label": "Arcade 5-in-1",
+    "primitiveType": "GenAIaeacdsnwHtmlPrimitive",
+    "trustedSources": []
+  },
+  "kjzo": {
+    "file": "kjzo.html",
+    "type": "html",
+    "label": "KJZO Chase Runner",
+    "primitiveType": "GenAIaeacdsnwHtmlPrimitive",
+    "trustedSources": []
+  },
+  "pinzo": {
+    "file": "pinzo.html",
+    "type": "html",
+    "label": "PINZO Piano 7 Keys",
+    "primitiveType": "GenAIaeacdsnwHtmlPrimitive",
+    "trustedSources": []
+  },
+  "pixzo": {
+    "file": "pixzo.html",
+    "type": "html",
+    "label": "PIXZO Pixel Maze",
+    "primitiveType": "GenAIaeacdsnwHtmlPrimitive",
+    "trustedSources": []
+  },
+  "xozo": {
+    "file": "xozo.html",
+    "type": "html",
+    "label": "XOZO Tic Tac Toe",
+    "primitiveType": "GenAIaeacdsnwHtmlPrimitive",
+    "trustedSources": []
+  },
+  "zonicv2": {
+    "file": "zonicv2.html",
+    "type": "html",
+    "label": "ZONIC V2 Laser & Boss",
+    "primitiveType": "GenAIaeacdsnwHtmlPrimitive",
+    "trustedSources": []
+  }
+}
